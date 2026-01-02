@@ -1,0 +1,8 @@
+count=0
+for f in $(ls output_*.jpg | sort); do
+    new=$(printf "image_%04d.jpg" "$count")
+    mv "$f" "$new"
+    ((count++))
+done
+
+#rename everytu9jg from 0 to n
